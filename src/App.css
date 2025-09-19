@@ -1,0 +1,19 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+   
+}
+
+.Country{
+  border: 2px solid greenyellow;
+  border-radius: 20px;
+  padding: 20px;
+  background-color: rgb(17, 35, 4);
+  margin-bottom: 20px;
+              
+}
+ 
+.Country-visited{
+  background-color: darkolivegreen;
+}
