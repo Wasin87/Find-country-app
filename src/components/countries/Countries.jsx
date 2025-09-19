@@ -25,13 +25,16 @@ import "../Country/Country.css";
     return (
         <div>
             <h2>In the countries: {countries.length}</h2>
-            <h3>Total Country Visited:{visitedCountries.length}</h3>
-            <h3>Total Flags Visited: {visitedFlags.length}</h3>
+            <h2>Total Country Visited:{visitedCountries.length}</h2>
+            
             <ol>
               {
                 visitedCountries.map(country => <li key= {country.cca3.cca3}>{country.name.common}</li>)
               }
             </ol>
+
+            <h3>Total Flags Visited: {visitedFlags.length}</h3>
+            <p>Visited image is: </p>
 
                    <div className='visited-flag-container'>
                     {
