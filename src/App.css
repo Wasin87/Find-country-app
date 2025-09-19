@@ -1,7 +1,7 @@
 #root {
   max-width: 1280px;
   margin: 0 auto;
-  padding: 2rem;
+  padding: 0 40px;
    
 }
 
@@ -11,9 +11,24 @@
   padding: 20px;
   background-color: rgb(17, 35, 4);
   margin-bottom: 20px;
+  height: 340px; 
+  width: 250px ;
               
 }
  
 .Country-visited{
   background-color: darkolivegreen;
+}
+ 
+.image{
+  height: 110px; 
+  width: 240px ;
+}
+
+.btn{
+
+   display: flex;
+   justify-content: space-between;
+   gap: 5px;
+  font-size: small;
 }
